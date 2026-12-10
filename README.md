@@ -84,6 +84,7 @@ disp("Audio DFT Analysis Completed Successfully.");
 ```
 
 **OUTPUT:**
+
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/bad5729d-c91c-4919-9773-5aa2ebda3142" />
 <img width="700" height="525" alt="image" src="https://github.com/user-attachments/assets/4e6fb872-a4db-49c1-a961-b50f42398951" />
 
