@@ -3,12 +3,16 @@
 **EXP 1 B : ANALYSIS OF DFT WITH AUDIO SIGNAL**
 
 **AIM:**
+
 To analyze audio signal by removing unwanted frequency.
 
 **APPARATUS REQUIRED:**
+
 PC installed with SCILAB/Python.
 
 **PROGRAM:**
+
+```
 clc;
 clear;
 close;
@@ -77,6 +81,7 @@ xtitle("DFT Phase Spectrum","Frequency (Hz)","Phase (Radians)");
 xgrid();
 
 disp("Audio DFT Analysis Completed Successfully.");
+```
 
 **OUTPUT:**
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/bad5729d-c91c-4919-9773-5aa2ebda3142" />
